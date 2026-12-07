@@ -54,16 +54,7 @@ With over 10 years of experience in IT across Software Engineering, Quality Assu
 | **[E2E & API Automation Boilerplate](https://github.com/liliancunha)** | Scalable test automation framework template integrated with CI/CD pipelines. | `Playwright` `TypeScript` `GitHub Actions` |
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=liliancunha&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=liliancunha&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</p>
-
----
-
+  
 ### 🛶 Beyond the Code
 
 * ⚡ **Fun fact:** I'm passionate about **outrigger canoeing (Va'a)** — a collective sport where rhythm, trust, and synchronization among the crew are everything. I bring that exact same mindset to cross-functional engineering teams.
@@ -73,5 +64,4 @@ With over 10 years of experience in IT across Software Engineering, Quality Assu
 ### 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lilianmendes2406)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lilianc.puc@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=liliancunha&color=0e75b6&style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lilianc.puc@gmail.com) 
